@@ -59,8 +59,8 @@ Sanjay
 Advanced Java Technology (AJT – 01CE0308)
 
 📝 Conclusion
-
-The Online Shopping System demonstrates the use of Java Swing and JDBC to develop a database-connected application with essential shopping and record-management functionalities.<img width="1101" height="735" alt="task 2 7" src="https://github.com/user-attachments/assets/3a1db1c0-6351-4375-9064-2a57c3b3a80e" />
+The Online Shopping System demonstrates the use of Java Swing and JDBC to develop a database-connected application with essential shopping and record-management functionalities.
+<img width="1101" height="735" alt="task 2 7" src="https://github.com/user-attachments/assets/3a1db1c0-6351-4375-9064-2a57c3b3a80e" />
 <img width="1102" height="732" alt="task 2 6" src="https://github.com/user-attachments/assets/35526345-27aa-44c6-a277-011f11e0ac56" />
 <img width="1102" height="736" alt="task 2 5" src="https://github.com/user-attachments/assets/bda29943-e67d-4b5c-a718-9d979ac8357e" />
 <img width="1106" height="737" alt="task 2 4" src="https://github.com/user-attachments/assets/24e4cfcd-52d7-483c-8c9a-b66914e1f2eb" />
